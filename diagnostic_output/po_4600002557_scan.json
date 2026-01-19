@@ -1,0 +1,85 @@
+{
+  "po_id": "4600002557",
+  "header": {
+    "__metadata": {
+      "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/PurchaseOrdersFP('4600002557')",
+      "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/PurchaseOrdersFP('4600002557')",
+      "type": "cds_zsd_purchase_orders_fp.PurchaseOrdersFPType"
+    },
+    "purchase_order_id": "4600002557",
+    "order_date": "/Date(1704931200000)/",
+    "buyer_company_name": "NADEC- KSA",
+    "buyer_email": "",
+    "supplier_company_name": "Company INDEFF FZ LLC/ Dubai",
+    "supplier_email": "bsad@indeff.com",
+    "Subtotal": "49574.01",
+    "tax": "0.00",
+    "grand_amount": "49574.01",
+    "currency": "USD",
+    "cdate": "/Date(1704931200000)/",
+    "to_invoices": {
+      "results": []
+    },
+    "to_items": {
+      "results": [
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600002557',purchase_item_no='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600002557',purchase_item_no='10')",
+            "type": "cds_zsd_purchase_orders_fp.itemType"
+          },
+          "purchase_order_id": "4600002557",
+          "purchase_item_no": "10",
+          "item_id": "",
+          "description": "LINE CONTROLLER 0EE - CORAZZA 1",
+          "hc_code": "",
+          "origin": "",
+          "quanity": "1",
+          "unit_of_measure": "SET",
+          "unit_price": "45387.00",
+          "currency": "USD",
+          "isdeliverd": false,
+          "open_quantity": "1",
+          "total": "45387.0000",
+          "status": "In Release"
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "__metadata": {
+        "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600002557',purchase_item_no='10')",
+        "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600002557',purchase_item_no='10')",
+        "type": "cds_zsd_purchase_orders_fp.itemType"
+      },
+      "purchase_order_id": "4600002557",
+      "purchase_item_no": "10",
+      "item_id": "",
+      "description": "LINE CONTROLLER 0EE - CORAZZA 1",
+      "hc_code": "",
+      "origin": "",
+      "quanity": "1",
+      "unit_of_measure": "SET",
+      "unit_price": "45387.00",
+      "currency": "USD",
+      "isdeliverd": false,
+      "open_quantity": "1",
+      "total": "45387.0000",
+      "status": "In Release"
+    }
+  ],
+  "validation": {
+    "po_id": "4600002557",
+    "found": true,
+    "page_found": 8,
+    "item_count": 1,
+    "header_total": 0.0,
+    "items_sum": 45387.0,
+    "mismatch": 45387.0,
+    "is_valid": false,
+    "possible_truncation": false,
+    "error": null
+  },
+  "timestamp": "2026-01-14T08:27:14.596465"
+}

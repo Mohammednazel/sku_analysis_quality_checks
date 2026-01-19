@@ -1,0 +1,919 @@
+{
+  "po_id": "4500019718",
+  "header": {
+    "__metadata": {
+      "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/PurchaseOrdersFP('4500019718')",
+      "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/PurchaseOrdersFP('4500019718')",
+      "type": "cds_zsd_purchase_orders_fp.PurchaseOrdersFPType"
+    },
+    "purchase_order_id": "4500019718",
+    "order_date": "/Date(1736208000000)/",
+    "buyer_company_name": "NADEC- KSA",
+    "buyer_email": "28914@nadec.com.sa",
+    "supplier_company_name": "Company INTEGRATED PACKAGING INDUSTRIES CO./31982 Al Ahsa",
+    "supplier_email": "31216@nadec.com.sa",
+    "Subtotal": "87500.00",
+    "tax": "0.00",
+    "grand_amount": "87500.00",
+    "currency": "SAR",
+    "cdate": "/Date(1736208000000)/",
+    "to_invoices": {
+      "results": [
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689108",
+          "grn_date": "/Date(1737417600000)/",
+          "ext_invoice": "8113650283",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689108",
+          "grn_date": "/Date(1737417600000)/",
+          "ext_invoice": "8113650283",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689108",
+          "grn_date": "/Date(1737417600000)/",
+          "ext_invoice": "8113650283",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689108",
+          "grn_date": "/Date(1737417600000)/",
+          "ext_invoice": "8113650283",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689108",
+          "grn_date": "/Date(1737417600000)/",
+          "ext_invoice": "8113650283",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689108",
+          "grn_date": "/Date(1737417600000)/",
+          "ext_invoice": "8113650283",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689108",
+          "grn_date": "/Date(1737417600000)/",
+          "ext_invoice": "8113650283",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000695744",
+          "grn_date": "/Date(1738195200000)/",
+          "ext_invoice": "8113762757",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689888",
+          "grn_date": "/Date(1737504000000)/",
+          "ext_invoice": "8113663584",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689888",
+          "grn_date": "/Date(1737504000000)/",
+          "ext_invoice": "8113663584",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689888",
+          "grn_date": "/Date(1737504000000)/",
+          "ext_invoice": "8113663584",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689888",
+          "grn_date": "/Date(1737504000000)/",
+          "ext_invoice": "8113663584",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689888",
+          "grn_date": "/Date(1737504000000)/",
+          "ext_invoice": "8113663584",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689888",
+          "grn_date": "/Date(1737504000000)/",
+          "ext_invoice": "8113663584",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000689888",
+          "grn_date": "/Date(1737504000000)/",
+          "ext_invoice": "8113663584",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890046",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1743292800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890044",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742601600000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4500019718',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4500019718",
+          "po_Item": "10",
+          "int_inv_no": "5105890045",
+          "inv_year": "2025",
+          "int_date": "/Date(1740441600000)/",
+          "grn": "5000691554",
+          "grn_date": "/Date(1737676800000)/",
+          "ext_invoice": "8113691198",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1742688000000)/"
+        }
+      ]
+    },
+    "to_items": {
+      "results": [
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4500019718',purchase_item_no='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4500019718',purchase_item_no='10')",
+            "type": "cds_zsd_purchase_orders_fp.itemType"
+          },
+          "purchase_order_id": "4500019718",
+          "purchase_item_no": "10",
+          "item_id": "12-1210104-0804",
+          "description": "120G TRNGL ROUND BOX TP&BTM PRICE FLASH",
+          "hc_code": "",
+          "origin": "",
+          "quanity": "500000",
+          "unit_of_measure": "PC",
+          "unit_price": "175.00",
+          "currency": "SAR",
+          "isdeliverd": true,
+          "open_quantity": "-16800",
+          "total": "87500",
+          "status": "GRN Posted"
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "__metadata": {
+        "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4500019718',purchase_item_no='10')",
+        "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4500019718',purchase_item_no='10')",
+        "type": "cds_zsd_purchase_orders_fp.itemType"
+      },
+      "purchase_order_id": "4500019718",
+      "purchase_item_no": "10",
+      "item_id": "12-1210104-0804",
+      "description": "120G TRNGL ROUND BOX TP&BTM PRICE FLASH",
+      "hc_code": "",
+      "origin": "",
+      "quanity": "500000",
+      "unit_of_measure": "PC",
+      "unit_price": "175.00",
+      "currency": "SAR",
+      "isdeliverd": true,
+      "open_quantity": "-16800",
+      "total": "87500",
+      "status": "GRN Posted"
+    }
+  ],
+  "validation": {
+    "po_id": "4500019718",
+    "found": true,
+    "page_found": 1,
+    "item_count": 1,
+    "header_total": 0.0,
+    "items_sum": 87500.0,
+    "mismatch": 87500.0,
+    "is_valid": false,
+    "possible_truncation": false,
+    "error": null
+  },
+  "timestamp": "2026-01-15T22:27:42.092047"
+}

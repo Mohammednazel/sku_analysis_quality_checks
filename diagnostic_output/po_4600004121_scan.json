@@ -1,0 +1,221 @@
+{
+  "po_id": "4600004121",
+  "header": {
+    "__metadata": {
+      "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/PurchaseOrdersFP('4600004121')",
+      "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/PurchaseOrdersFP('4600004121')",
+      "type": "cds_zsd_purchase_orders_fp.PurchaseOrdersFPType"
+    },
+    "purchase_order_id": "4600004121",
+    "order_date": "/Date(1737331200000)/",
+    "buyer_company_name": "NADEC - Bahrain",
+    "buyer_email": "ba.alburaidi@nadec.com.sa",
+    "supplier_company_name": "Company MOHAMMED AHMADI CO. WLL/ Manama",
+    "supplier_email": "pramod@macbh.com",
+    "Subtotal": "8860.050",
+    "tax": "0.00",
+    "grand_amount": "8860.050",
+    "currency": "BHD",
+    "cdate": "/Date(1737331200000)/",
+    "to_invoices": {
+      "results": [
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4600004121',po_Item='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4600004121',po_Item='10')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4600004121",
+          "po_Item": "10",
+          "int_inv_no": "5105943326",
+          "inv_year": "2025",
+          "int_date": "/Date(1761004800000)/",
+          "grn": "5000698225",
+          "grn_date": "/Date(1738540800000)/",
+          "ext_invoice": "115451,5568,5682",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1759190400000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4600004121',po_Item='20')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4600004121',po_Item='20')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4600004121",
+          "po_Item": "20",
+          "int_inv_no": "5105884326",
+          "inv_year": "2025",
+          "int_date": "/Date(1738540800000)/",
+          "grn": "5000698225",
+          "grn_date": "/Date(1738540800000)/",
+          "ext_invoice": "115451,5568,5682",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1730332800000)/"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4600004121',po_Item='30')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/invoice(po='4600004121',po_Item='30')",
+            "type": "cds_zsd_purchase_orders_fp.invoiceType"
+          },
+          "po": "4600004121",
+          "po_Item": "30",
+          "int_inv_no": "5105884325",
+          "inv_year": "2025",
+          "int_date": "/Date(1738540800000)/",
+          "grn": "5000698225",
+          "grn_date": "/Date(1738540800000)/",
+          "ext_invoice": "115451,5568,5682",
+          "FiscalYear": "2025",
+          "due_date": "/Date(1732924800000)/"
+        }
+      ]
+    },
+    "to_items": {
+      "results": [
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600004121',purchase_item_no='10')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600004121',purchase_item_no='10')",
+            "type": "cds_zsd_purchase_orders_fp.itemType"
+          },
+          "purchase_order_id": "4600004121",
+          "purchase_item_no": "10",
+          "item_id": "",
+          "description": "SEPTEMBER 2024",
+          "hc_code": "",
+          "origin": "",
+          "quanity": "1",
+          "unit_of_measure": "EA",
+          "unit_price": "2530.000",
+          "currency": "BHD",
+          "isdeliverd": true,
+          "open_quantity": "0",
+          "total": "25300",
+          "status": "GRN Posted"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600004121',purchase_item_no='20')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600004121',purchase_item_no='20')",
+            "type": "cds_zsd_purchase_orders_fp.itemType"
+          },
+          "purchase_order_id": "4600004121",
+          "purchase_item_no": "20",
+          "item_id": "",
+          "description": "OCTOBER 2024",
+          "hc_code": "",
+          "origin": "",
+          "quanity": "1",
+          "unit_of_measure": "EA",
+          "unit_price": "2375.000",
+          "currency": "BHD",
+          "isdeliverd": true,
+          "open_quantity": "0",
+          "total": "23750",
+          "status": "GRN Posted"
+        },
+        {
+          "__metadata": {
+            "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600004121',purchase_item_no='30')",
+            "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600004121',purchase_item_no='30')",
+            "type": "cds_zsd_purchase_orders_fp.itemType"
+          },
+          "purchase_order_id": "4600004121",
+          "purchase_item_no": "30",
+          "item_id": "",
+          "description": "NOVEMEBR 2024",
+          "hc_code": "",
+          "origin": "",
+          "quanity": "1",
+          "unit_of_measure": "EA",
+          "unit_price": "3955.050",
+          "currency": "BHD",
+          "isdeliverd": true,
+          "open_quantity": "0",
+          "total": "39551",
+          "status": "GRN Posted"
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "__metadata": {
+        "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600004121',purchase_item_no='10')",
+        "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600004121',purchase_item_no='10')",
+        "type": "cds_zsd_purchase_orders_fp.itemType"
+      },
+      "purchase_order_id": "4600004121",
+      "purchase_item_no": "10",
+      "item_id": "",
+      "description": "SEPTEMBER 2024",
+      "hc_code": "",
+      "origin": "",
+      "quanity": "1",
+      "unit_of_measure": "EA",
+      "unit_price": "2530.000",
+      "currency": "BHD",
+      "isdeliverd": true,
+      "open_quantity": "0",
+      "total": "25300",
+      "status": "GRN Posted"
+    },
+    {
+      "__metadata": {
+        "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600004121',purchase_item_no='20')",
+        "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600004121',purchase_item_no='20')",
+        "type": "cds_zsd_purchase_orders_fp.itemType"
+      },
+      "purchase_order_id": "4600004121",
+      "purchase_item_no": "20",
+      "item_id": "",
+      "description": "OCTOBER 2024",
+      "hc_code": "",
+      "origin": "",
+      "quanity": "1",
+      "unit_of_measure": "EA",
+      "unit_price": "2375.000",
+      "currency": "BHD",
+      "isdeliverd": true,
+      "open_quantity": "0",
+      "total": "23750",
+      "status": "GRN Posted"
+    },
+    {
+      "__metadata": {
+        "id": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600004121',purchase_item_no='30')",
+        "uri": "https://vhnadqs4ap01.hec.nadec.com.sa:8000/sap/opu/odata/sap/ZFP_PURCHASE_ORDER_DATA/item(purchase_order_id='4600004121',purchase_item_no='30')",
+        "type": "cds_zsd_purchase_orders_fp.itemType"
+      },
+      "purchase_order_id": "4600004121",
+      "purchase_item_no": "30",
+      "item_id": "",
+      "description": "NOVEMEBR 2024",
+      "hc_code": "",
+      "origin": "",
+      "quanity": "1",
+      "unit_of_measure": "EA",
+      "unit_price": "3955.050",
+      "currency": "BHD",
+      "isdeliverd": true,
+      "open_quantity": "0",
+      "total": "39551",
+      "status": "GRN Posted"
+    }
+  ],
+  "validation": {
+    "po_id": "4600004121",
+    "found": true,
+    "page_found": 1,
+    "item_count": 3,
+    "header_total": 0.0,
+    "items_sum": 88601.0,
+    "mismatch": 88601.0,
+    "is_valid": false,
+    "possible_truncation": false,
+    "error": null
+  },
+  "timestamp": "2026-01-15T23:51:17.080479"
+}
